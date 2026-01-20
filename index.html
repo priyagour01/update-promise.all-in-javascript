@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Promise.all() Example</h1>
+    <button onclick="runPromises()">Run Promises</button>
+
+    <h2>Output:</h2>
+    <p id="output"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!-- Promise.all(): is used to run multiple promises at the same time.
+the .then() method is executed only when all promises are successfully resolved.
+// if any one promise is rejected , the entire Promise.all() is rejected abd control goes to .catch()
+Interview-ready line: Promise.all() executes multiple asynchronous operations in parallel and resolves
+only when all of them complete successfully.
+
+//Promise.all(): iska use multiple promises ko ek sath run karne ke liye hota h
+jab sab promises resolved ho jaate hain, tabhi .then() chalta h.
+// Agar ek bhi promise reject ho gya -> pura Promise.all() reject ho jata h. 
+-->
